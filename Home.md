@@ -92,7 +92,7 @@ function getFilteredData(range) {
   </li>
 </ol>
 
-<h2>🧠 โค้ด Arduino (ตัดข้อมูลสำคัญออกแล้ว)</h2>
+<h2>🧠 โค้ด Arduino</h2>
 <pre><code>#include &lt;Wire.h&gt;
 #include &lt;Adafruit_SSD1306.h&gt;
 #include &lt;Adafruit_GFX.h&gt;
