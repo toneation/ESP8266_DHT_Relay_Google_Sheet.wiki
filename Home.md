@@ -1,19 +1,3 @@
-<!DOCTYPE html>
-<html lang="th">
-<head>
-  <meta charset="UTF-8">
-  <title>คู่มือ ESP8266 ส่งข้อมูลไปยัง Google Sheets</title>
-  <style>
-    body { font-family: sans-serif; line-height: 1.6; padding: 20px; max-width: 800px; margin: auto; }
-    h1, h2, h3 { color: #2c3e50; }
-    code, pre { background: #f4f4f4; padding: 10px; border-radius: 5px; display: block; overflow-x: auto; }
-    table { border-collapse: collapse; width: 100%; margin-bottom: 20px; }
-    th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
-    th { background-color: #eee; }
-  </style>
-</head>
-<body>
-
 <h1>📘 คู่มือการติดตั้ง ESP8266 ESP-12F ส่งข้อมูลไปยัง Google Sheets</h1>
 
 <h2>🧰 อุปกรณ์ที่ต้องใช้</h2>
@@ -219,7 +203,3 @@ void loop() {
   <li>ห้ามเผยแพร่ ssid, password หรือ scriptURL ต่อสาธารณะ</li>
   <li>หากต้องการความปลอดภัยสูงขึ้น ควรใช้ token หรือรหัสผ่านร่วมกับ Web App</li>
 </ul>
-
-</body>
-
-</html>
